@@ -43,10 +43,6 @@ Spotify-Web-Player-Clone/
 2. Open the project folder in VS Code.
 3. Run `index.html` using Live Server.
 
-## 📸 Preview
-
-![Spotify Web Player Clone](assets/project-preview.png)
-
 ## 🔮 Future Improvements
 
 - Functional music playback.
